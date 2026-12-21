@@ -1,0 +1,29 @@
+[project]
+name = "cs2-mlops"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Your Name",email = "you@example.com"}
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pandas (>=3.0.6,<4.0.0)",
+    "numpy (>=2.5.4,<3.0.0)",
+    "scikit-learn (>=1.9.1,<2.0.0)",
+    "fastapi (>=0.168.3,<0.169.0)",
+    "uvicorn (>=0.58.0,<0.59.0)",
+    "joblib (>=1.6.0,<2.0.0)",
+    "mlflow (>=3.18.2,<4.0.0)",
+    "xgboost (>=3.4.1,<4.0.0)",
+    "lightgbm (>=4.7.0,<5.0.0)",
+    "prometheus-fastapi-instrumentator (>=8.1.1,<9.0.0)",
+    "shap (>=0.54.1,<0.55.0)",
+    "pytest (>=9.2.0,<10.0.0)",
+    "httpx (>=0.29.0,<0.30.0)",
+    "optuna (>=5.1.0,<6.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
